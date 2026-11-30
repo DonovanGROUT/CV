@@ -153,20 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Initialisation de intl-tel-input
     const iti = window.intlTelInput(input, {
-        initialCountry: "auto",
-        geoIpLookup(callback) {
-            fetch('https://ipinfo.io?token=2ee5851481d61d')
-                .then(response => response.json())
-                .then(data => {
-                    const countryCode = data.country ? data.country.toLowerCase() : "fr";
-                    callback(countryCode);
-                    iti.setCountry(countryCode);
-                })
-                .catch(() => {
-                    callback("fr");
-                    iti.setCountry("fr");
-                });
-        },
+        initialCountry: "fr",
         utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/js/utils.js"
     });
 
