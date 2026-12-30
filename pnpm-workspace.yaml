@@ -1,5 +1,5 @@
 overrides:
-  "minimatch": ">=11.0.8"
+  "minimatch": ">=11.0.25"
   "source-map-js": ">=1.2.2"
   "compression": ">=1.8.2"
   "postcss-selector-parser": ">=7.1.8"
