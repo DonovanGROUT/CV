@@ -14,14 +14,14 @@
   },
   "devDependencies": {
     "@fullhuman/postcss-purgecss": "^8.0.0",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier": "5.8.3",
     "postcss": "^8.5.6",
     "postcss-cli": "^11.0.0",
     "serve": "^14.2.5",
     "terser": "^5.51.4"
   },
   "scripts": {
-    "minify-html": "pnpm exec html-minifier-terser \"index.html\" -o \"dist/index.html\" --collapse-whitespace --remove-comments --minify-css true --minify-js true && pnpm exec html-minifier-terser \"politique-confidentialite.html\" -o \"dist/politique-confidentialite.html\" --collapse-whitespace --remove-comments --minify-css true --minify-js true && pnpm exec html-minifier-terser \"remerciement-formulaire.html\" -o \"dist/remerciement-formulaire.html\" --collapse-whitespace --remove-comments --minify-css true --minify-js true",
+    "minify-html": "pnpm exec html-minifier \"index.html\" -o \"dist/index.html\" --collapse-whitespace --remove-comments --minify-css true --minify-js true && pnpm exec html-minifier \"politique-confidentialite.html\" -o \"dist/politique-confidentialite.html\" --collapse-whitespace --remove-comments --minify-css true --minify-js true && pnpm exec html-minifier \"remerciement-formulaire.html\" -o \"dist/remerciement-formulaire.html\" --collapse-whitespace --remove-comments --minify-css true --minify-js true",
     "minify-css-style": "postcss css/style.css -o dist/style.css && postcss dist/style.css --use cssnano -o dist/style.min.css",
     "minify-css-owl": "cp assets/css/owl.carousel.min.css dist/owl.carousel.min.css",
     "minify-js": "pnpm exec terser \"assets/js/intlTelInput.js\" -o \"dist/intlTelInput.min.js\" --compress --mangle && pnpm exec terser \"js/scripts-critical.js\" -o \"dist/scripts-critical.min.js\" --compress --mangle && pnpm exec terser \"js/scripts-non-critical.js\" -o \"dist/scripts-non-critical.min.js\" --compress --mangle && pnpm exec terser \"assets/js/owl.carousel.min.js\" -o \"dist/owl.carousel.min.js\" --compress --mangle",
